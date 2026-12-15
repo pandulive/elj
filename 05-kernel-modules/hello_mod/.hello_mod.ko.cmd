@@ -1,0 +1,1 @@
+savedcmd_hello_mod.ko := aarch64-linux-gnu-ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /usr/src/linux-headers-6.18.65+rpt-rpi-v8/arch/arm64/module.lds -o hello_mod.ko hello_mod.o hello_mod.mod.o .module-common.o
