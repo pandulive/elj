@@ -19,10 +19,11 @@ __section(".gnu.linkonce.this_module") = {
 static const struct modversion_info ____versions[]
 __used __section("__versions") = {
 	{ 0x92997ed8, "_printk" },
+	{ 0x3fe89107, "param_ops_charp" },
 	{ 0xf10622ee, "module_layout" },
 };
 
 MODULE_INFO(depends, "");
 
 
-MODULE_INFO(srcversion, "C11F49CB729C4D862709934");
+MODULE_INFO(srcversion, "05846B6975C19D2B9C97095");
